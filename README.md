@@ -1,7 +1,9 @@
 ### Hi, I’m Alban (`@alban604`)
 
 Engineering student in Computer Science & Applied Mathematics at **ENSIMAG** (Grenoble INP – UGA)
+
 **Interest :** AI & ML, algorithms, numerical simulation, and low-level systems (C/C++, Rust, RISC-V, parallel computing)
+
 **Reach me:** `alban.derycke@gmail.com`
 
 
